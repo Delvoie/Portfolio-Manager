@@ -1,0 +1,58 @@
+/* Global styles for consistent appearance */
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+    padding: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: black;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+#projectList {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.projectCard {
+    border: 5px solid lavender;
+    border-radius: 8px;
+    transition: transform 0.4s; /* hover effect */
+    width: 100%;
+}
+
+/* Bootstrap card hover effect */
+.projectCard:hover {
+    transform: translate3d(-3px, -3px, 0);
+    box-shadow: 0 4px 8px;
+}
+
+.skillTag {
+    background-color: lavender;
+    border-radius: 8px;
+    padding: 5px 9px;
+    margin: 3px;
+    display: inline-block;
+}
+
+.alertFade {
+    visibility: hidden;
+    opacity: 0;
+    transition: visibility 0s 4s, opacity 2s linear;
+}
+
+.formSection {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
